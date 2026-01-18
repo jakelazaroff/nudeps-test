@@ -1,0 +1,13 @@
+{
+  "name": "nudeps-test",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "nudeps": "^0.0.2"
+  },
+  "dependencies": {
+    "preact": "^10.28.2"
+  }
+}
